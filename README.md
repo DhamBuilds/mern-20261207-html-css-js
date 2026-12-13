@@ -92,6 +92,7 @@ p {
 ```
 
 ### CSS Properties
+
 1. color, background-color
 2. text
 3. font
@@ -104,13 +105,12 @@ p {
 10. unit
 11. flex
 12. icon
+13. form
+14. variables
+15. background image
+16. grid
+17. transform
+18. animation
+19. responsive design: mobile first design
 
 =================
-
-- variables
-- background image
-- form
-- grid
-- transform
-- animation
-- responsive design
